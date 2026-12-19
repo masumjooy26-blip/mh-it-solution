@@ -1,0 +1,6 @@
+{
+  "name": "ELIS — Personal AI Desktop Assistant",
+  "description": "Your Personal AI. Your PC. Your Control. Desktop Control Center for AI commands, File Optimization, Gmail SMTP Diagnostics, Backup & Approval Security.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

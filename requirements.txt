@@ -1,0 +1,4 @@
+# Pinned runtime dependencies for MH.it Python Desktop App & Watchdog tools
+pystray==0.19.5
+pillow==11.0.0
+pyinstaller==6.11.1
